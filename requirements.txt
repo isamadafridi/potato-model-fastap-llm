@@ -1,0 +1,12 @@
+tensorflow==2.20.0
+fastapi
+uvicorn[standard]
+python-multipart
+pillow
+numpy
+scikit-learn
+matplotlib
+langchain-groq
+langchain-core
+pydantic-settings
+python-dotenv
